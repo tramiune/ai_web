@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="style.css?v=7">
     <link rel="stylesheet" href="trends-feature.css?v=3">
     <link rel="icon" type="image/png" href="favicon.png">
 
@@ -416,7 +416,7 @@
                         <p class="user-email-text" style="margin: 6px 0 0; opacity: 0.65; font-size: 0.9rem;"></p>
                     </div>
                     <div class="myvideo-actions">
-                        <button class="btn-topup-inline" onclick="window.openTopupModal()" type="button">
+                        <button id="home-topup-inline-btn" class="btn-topup-inline" onclick="window.openTopupModal()" type="button">
                             <span class="btn-topup-inline__label" data-i18n="dashboard.topup">Nạp coin</span>
                         </button>
                         <button type="button" id="home-auto-video-btn" class="btn-auto-video" onclick="window.openBatchChannelModal()" style="display: none !important;">
@@ -429,7 +429,7 @@
                             <span data-i18n="dashboard.course_promo_btn">Giảm sốc 50%</span>
                             <span class="auto-video-new-badge" style="background: #ef4444; color: #fff;" data-i18n="dashboard.course_promo_badge">HOT</span>
                         </button>
-                        <button class="btn-primary" onclick="window.openOrderModal()" data-i18n="dashboard.create_new" style="white-space: nowrap;">+ Tạo video mới</button>
+                        <button id="home-create-video-btn" class="btn-primary btn-create-video-hero" onclick="window.openOrderModal()" data-i18n="dashboard.create_new" style="white-space: nowrap;">+ Tạo video mới</button>
                     </div>
                 </div>
             </div>
@@ -1384,7 +1384,7 @@
     <!-- Supabase Auth & Data Layer (Shared AquaAI Project, isolated motion_* tables) -->
     <script type="module">
         import { motionApi, ADMIN_EMAILS } from "./supabase-client.js?v=3";
-        import { initAppLogic } from "./script.js?v=13";
+        import { initAppLogic } from "./script.js?v=14";
 
         window.motionApi = motionApi;
         window.ADMIN_EMAILS = ADMIN_EMAILS;
