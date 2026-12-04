@@ -6,7 +6,7 @@
 (function () {
     'use strict';
 
-    const R2_TREND_BASE = 'https://pub-4496e76c4ba34c28980998855e485fbd.r2.dev/trends';
+    const R2_TREND_BASE = 'https://pub-2b53cd37b4a44642afdbb8bb470bde66.r2.dev/trends';
     const UPLOAD_WORKER_URL = 'https://motionai-upload-api.traderfinn0312.workers.dev';
     const MAX_IMAGE_BYTES = 15 * 1024 * 1024;
 
